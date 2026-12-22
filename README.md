@@ -28,6 +28,7 @@ Tools for house-training routines, sleep schedules and day-to-day puppy care.
 - [Dogs Trust: Dog and Puppy Advice](https://www.dogstrust.org.uk/dog-advice) - Free, welfare-charity guides covering puppy arrival, toilet training, socialization, enrichment and senior dog care.
 - [Blue Cross: Dog and Puppy Advice](https://www.bluecross.org.uk/advice/dog) - Practical UK veterinary charity advice covering settling in a puppy, daily routines and common health checks.
 - [PDSA: Puppies and Dogs](https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs) - Vet-written care guides on vaccinations, worming, neutering, diet and puppy milestones.
+- [The Patient Puppy](https://thepatientpuppy.blogspot.com/) - Free puppy potty-training schedules by age, daily routine guides and printable potty, feeding and training trackers. Web (free).
 
 ## Anxiety, Noise Phobia and Calm Behavior
 
